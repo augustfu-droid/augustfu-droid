@@ -27,10 +27,13 @@
 
 ### 🛠️ Kestrel DevTools — Local-First AI DevTools, MCP Server & Public Data APIs
 
+**How much will your next AI coding task cost?** Load the sample prompt and compare estimated token costs across models. [Try the free calculator](https://kestreldevtools.site/calc.html) · [Browse Kestrel tools](https://kestreldevtools.site/#software)
+
 | Product | What It Does | Direct Links |
 | :--- | :--- | :--- |
 | 🛡️ **[`tokenguard-mcp`](https://github.com/augustfu-droid/tokenguard-mcp)** | Zero-dependency local CLI & stdio MCP server for Claude Code, Cursor & Windsurf — repo token hogs, 10-model USD estimator, XML/MD context packer & CI secret guard (`npx tokenguard-mcp scan .`) | [📦 npm](https://www.npmjs.com/package/tokenguard-mcp) · [🌐 Docs & ROI Calc](https://augustfu-droid.github.io/tokenguard-mcp/) · [🔑 Pro License ($19)](https://www.creem.io/product/prod_T2ytVQvgiLAWMMxLKnTXU) |
 | 🧩 **[`vscode-tokenguard`](https://github.com/augustfu-droid/vscode-tokenguard)** | Zero-dependency VS Code, Cursor & Windsurf extension — live status-bar token/USD meter, in-editor secret-leak diagnostics (auto-redacted) & 1-click context pack | [⬇️ Download `.vsix`](https://github.com/augustfu-droid/vscode-tokenguard/releases/latest) · [📂 Repo](https://github.com/augustfu-droid/vscode-tokenguard) · [🌐 Official Site](https://kestreldevtools.site/) |
 | 🗂️ **[ChatVault MD Pro](https://kestreldevtools.site/#software)** | 100% local Chrome/Edge/Firefox extension exporting ChatGPT, Claude & Gemini conversations to clean Markdown, Obsidian YAML frontmatter & JSON backups with zero cloud upload | [🌐 Overview](https://kestreldevtools.site/#software) · [🔑 Pro License ($12)](https://www.creem.io/product/prod_6FAs5ee2liyqtEKnREORms) |
+| 📡 **[Agent Usage Radar](https://kestreldevtools.site/radar.html)** | Summarizes token usage and creative credits from supported local AI tools | [Product overview](https://kestreldevtools.site/radar.html) |
 | ⚡ **[Kestrel Apify Public Data APIs](https://apify.com/kestrel_devtools)** | **11 live browserless, Pay-Per-Event (`$0` start fee) MCP-ready Actors**: 181-Board ATS Jobs, 6-Board Remote Jobs, Apple App Store Reviews, Apple Podcasts & RSS Host Emails, Substack Newsletters, Product Hunt/HN Launch Radar, arXiv/OpenAlex Papers, `llms.txt` GEO Auditor & more | [🚀 Browse Apify Store](https://apify.com/kestrel_devtools) · [⚙️ 7 n8n Workflows ($19)](https://www.creem.io/product/prod_1MMnWcqcvxKkNOWEXFdkyX) |
 | 🌐 **[`open-agentic-web-hub`](https://github.com/augustfu-droid/open-agentic-web-hub)** | Cognizant MVP Profile 0.3 compliant Agentic Web Hub with live 100/100 conformance scoring & Web Crypto Ed25519 manifest signing | [🌐 Live Hub](https://augustfu-droid.github.io/open-agentic-web-hub/) |
