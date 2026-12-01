@@ -3,12 +3,18 @@
 [![YouTube English Channel](https://img.shields.io/badge/YouTube-InkStar%20Quant%20(EN)-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@InkStarQuant)
 [![YouTube Chinese Channel](https://img.shields.io/badge/YouTube-%E5%A2%A8%E7%82%B9%E6%88%90%E6%98%9F%20%7C%20%E5%A4%A7%E9%98%9F%E9%95%BF%20(CN)-C8483B?style=for-the-badge&logo=youtube)](https://www.youtube.com/@InkIntoStarsCN)
 [![Official Store](https://img.shields.io/badge/Official%20Store-kestreldevtools.site-0EA5E9?style=for-the-badge)](https://kestreldevtools.site/)
+[![Agent Usage Radar v1.0.0](https://img.shields.io/badge/Agent%20Usage%20Radar-v1.0.0-14B8A6?style=for-the-badge)](https://kestreldevtools.site/radar.html)
+[![npm agent-usage-radar](https://img.shields.io/badge/npm-agent--usage--radar-CB3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/agent-usage-radar)
 [![Free 62p Sample](https://img.shields.io/badge/2315p%20Monograph-Free%2062p%20Sample-10B981?style=for-the-badge)](https://kestreldevtools.site/sample/)
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-11%20Public%20APIs-00B388?style=for-the-badge)](https://apify.com/kestrel_devtools)
 [![npm tokenguard-mcp](https://img.shields.io/badge/npm-tokenguard--mcp-CB3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/tokenguard-mcp)
 
 > *"Every data point is a drop of ink on Xuan paper; machine learning is seeing constellations in the ink."*
 > *"Tools and models change; the underlying mathematical intuition never changes."*
+
+> 📡 **Pinned Release — [`Agent Usage Radar v1.0.0`](https://kestreldevtools.site/radar.html)**: Zero-dependency local CLI, loopback GUI & stdio MCP server auditing **28+ AI agents, IDEs & AIGC studios** (Codex, Claude Code, Antigravity, Hermes WSL, Dreamina, MiniMax, Cursor) with daily-synced Schema 2 pricing. Run **`npx agent-usage-radar scan`** (MIT core + 14-day free Pro trial) · [**Early-Bird Pro ($14.90 · 3 Devices)**](https://www.creem.io/product/prod_4WGfr9iaXR585zlZrOtHfk) · [**npm**](https://www.npmjs.com/package/agent-usage-radar) · [**GitHub**](https://github.com/augustfu-droid/agent-usage-radar)
+
+[![Agent Usage Radar v1.0.0 Promo Banner](https://kestreldevtools.site/media/agent-radar-promo-banner.png)](https://kestreldevtools.site/radar.html)
 
 ---
 
@@ -31,9 +37,9 @@
 
 | Product | What It Does | Direct Links |
 | :--- | :--- | :--- |
+| 📡 **[`agent-usage-radar`](https://github.com/augustfu-droid/agent-usage-radar)** *(New v1.0.0)* | Zero-dependency Node 24 CLI (`npx agent-usage-radar scan`), loopback GUI (`ui`) & stdio MCP server (`mcp`) auditing **28+ AI agents, IDEs & AIGC credits** across Host + WSL2 with WAL-safe SQLite reads & daily Schema 2 pricing (`74/74` tests) | [📦 npm](https://www.npmjs.com/package/agent-usage-radar) · [🌐 Benchmark & Trial](https://kestreldevtools.site/radar.html) · [🔑 Pro Early-Bird ($14.90)](https://www.creem.io/product/prod_4WGfr9iaXR585zlZrOtHfk) |
 | 🛡️ **[`tokenguard-mcp`](https://github.com/augustfu-droid/tokenguard-mcp)** | Zero-dependency local CLI & stdio MCP server for Claude Code, Cursor & Windsurf — repo token hogs, 10-model USD estimator, XML/MD context packer & CI secret guard (`npx tokenguard-mcp scan .`) | [📦 npm](https://www.npmjs.com/package/tokenguard-mcp) · [🌐 Docs & ROI Calc](https://augustfu-droid.github.io/tokenguard-mcp/) · [🔑 Pro License ($19)](https://www.creem.io/product/prod_T2ytVQvgiLAWMMxLKnTXU) |
 | 🧩 **[`vscode-tokenguard`](https://github.com/augustfu-droid/vscode-tokenguard)** | Zero-dependency VS Code, Cursor & Windsurf extension — live status-bar token/USD meter, in-editor secret-leak diagnostics (auto-redacted) & 1-click context pack | [⬇️ Download `.vsix`](https://github.com/augustfu-droid/vscode-tokenguard/releases/latest) · [📂 Repo](https://github.com/augustfu-droid/vscode-tokenguard) · [🌐 Official Site](https://kestreldevtools.site/) |
 | 🗂️ **[ChatVault MD Pro](https://kestreldevtools.site/#software)** | 100% local Chrome/Edge/Firefox extension exporting ChatGPT, Claude & Gemini conversations to clean Markdown, Obsidian YAML frontmatter & JSON backups with zero cloud upload | [🌐 Overview](https://kestreldevtools.site/#software) · [🔑 Pro License ($12)](https://www.creem.io/product/prod_6FAs5ee2liyqtEKnREORms) |
-| 📡 **[Agent Usage Radar](https://kestreldevtools.site/radar.html)** | Summarizes token usage and creative credits from supported local AI tools | [Product overview](https://kestreldevtools.site/radar.html) |
 | ⚡ **[Kestrel Apify Public Data APIs](https://apify.com/kestrel_devtools)** | **11 live browserless, Pay-Per-Event (`$0` start fee) MCP-ready Actors**: 181-Board ATS Jobs, 6-Board Remote Jobs, Apple App Store Reviews, Apple Podcasts & RSS Host Emails, Substack Newsletters, Product Hunt/HN Launch Radar, arXiv/OpenAlex Papers, `llms.txt` GEO Auditor & more | [🚀 Browse Apify Store](https://apify.com/kestrel_devtools) · [⚙️ 7 n8n Workflows ($19)](https://www.creem.io/product/prod_1MMnWcqcvxKkNOWEXFdkyX) |
 | 🌐 **[`open-agentic-web-hub`](https://github.com/augustfu-droid/open-agentic-web-hub)** | Cognizant MVP Profile 0.3 compliant Agentic Web Hub with live 100/100 conformance scoring & Web Crypto Ed25519 manifest signing | [🌐 Live Hub](https://augustfu-droid.github.io/open-agentic-web-hub/) |
